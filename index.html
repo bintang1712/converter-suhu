@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Converter Suhu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Converter Suhu</h1>
+    <p class="subtitle">Konversi Celcius, Fahrenheit, Kelvin, dan Reamur</p>
+
+    <div class="card">
+      <label for="temperature">Masukkan suhu</label>
+      <input type="number" id="temperature" placeholder="Contoh: 100" step="any" />
+
+      <label for="fromUnit">Dari satuan</label>
+      <select id="fromUnit">
+        <option value="" selected disabled>Pilih satuan asal</option>
+        <option value="celsius">Celcius</option>
+        <option value="fahrenheit">Fahrenheit</option>
+        <option value="kelvin">Kelvin</option>
+        <option value="reamur">Reamur</option>
+      </select>
+
+      <label for="toUnit">Ke satuan</label>
+      <select id="toUnit" disabled>
+        <option value="" selected>Pilih satuan asal dulu</option>
+      </select>
+
+      <button id="convertBtn">Konversi</button>
+
+      <div id="result" class="result">Hasil akan muncul di sini.</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <div class="watermark">Bintang Hary Akhbar TE 25</div>
+</body>
+</html>
